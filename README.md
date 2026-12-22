@@ -27,4 +27,4 @@ Chari is a mobile wallet that lets people manage their money from one app: open 
 - Launched March 2025 and updated continuously since
 
 ---
-Project by [The Hitek Agency](https://thehitekagency.com): a Houston-based software development company.
+Project by [The Hitek Agency](https://thehitekagency.com): a Houston-based software development company.....
